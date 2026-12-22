@@ -1,0 +1,31 @@
+# name=Google Antigravity 规则
+# Google Antigravity Rules
+# Loon 导入时自选代理组，选美国组（手机版排除 EEA、英国、瑞士，不要选这三个地区的节点）
+# 来源：Antigravity 官方文档网络端点 + 2026-12-22 iPhone 15 Pro Max Loon 规则命中实测 21 个域名
+# 共用域名说明：accounts.google.com、www.googleapis.com、storage.googleapis.com、googleusercontent.com、gstatic.com、usercontent.goog 为 Google 共用基础设施，导入后会随本表策略走
+# 核心 4 条
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity.google.com
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN-SUFFIX,usercontent.goog
+# Agent 执行接口 7 条
+DOMAIN-SUFFIX,daily-cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,cloudcode-pa.googleapis.com
+DOMAIN-SUFFIX,aicode.googleapis.com
+DOMAIN-SUFFIX,cloudaicompanion.googleapis.com
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,aiplatform.googleapis.com
+DOMAIN-SUFFIX,businessaicode.googleapis.com
+# 登录与客户端服务 5 条
+DOMAIN-SUFFIX,accounts.google.com
+DOMAIN-SUFFIX,oauth2.googleapis.com
+DOMAIN-SUFFIX,www.googleapis.com
+DOMAIN-SUFFIX,storage.googleapis.com
+DOMAIN-SUFFIX,play.googleapis.com
+# 搜索与静态资源 4 条
+DOMAIN-SUFFIX,vertexaisearch.cloud.google.com
+DOMAIN-SUFFIX,googleusercontent.com
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,gvt1.com
+# 更新 1 条
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
