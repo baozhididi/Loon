@@ -25,7 +25,7 @@
 
 | 规则 | 用途 | 策略 | 订阅 |
 | --- | --- | --- | :---: |
-| [AppleAI.list](AppleAI.list) | Apple Intelligence、Siri 与 ChatGPT 扩展 | 🇺🇸 美国 | [订阅](https://raw.githubusercontent.com/baozhididi/Loon/Rule/AppleAI.list) |
+| [AppleAI.list](AppleAI.list) | Apple Intelligence、Siri 与 ChatGPT 扩展 | 🇺🇸 | [订阅](https://raw.githubusercontent.com/baozhididi/Loon/Rule/AppleAI.list) |
 | [iCloud.list](iCloud.list) | iCloud、CloudKit、私密中继、Apple ID 鉴权与定位 | 自选 | [订阅](https://raw.githubusercontent.com/baozhididi/Loon/Rule/iCloud.list) |
 | [AppStore.list](AppStore.list) | App Store 内容分发 | 自选 | [订阅](https://raw.githubusercontent.com/baozhididi/Loon/Rule/AppStore.list) |
 
@@ -33,9 +33,9 @@
 
 | 规则 | 用途 | 策略 | 订阅 |
 | --- | --- | --- | :---: |
-| [Google-Antigravity.list](Google-Antigravity.list) | Google Antigravity 编程智能体 | 🇺🇸 美国 | [订阅](https://raw.githubusercontent.com/baozhididi/Loon/Rule/Google-Antigravity.list) |
+| [Google-Antigravity.list](Google-Antigravity.list) | Google Antigravity 编程智能体 | 🇺🇸 | [订阅](https://raw.githubusercontent.com/baozhididi/Loon/Rule/Google-Antigravity.list) |
 | [Qwen.list](Qwen.list) | 通义千问与 DashScope 接口 | DIRECT | [订阅](https://raw.githubusercontent.com/baozhididi/Loon/Rule/Qwen.list) |
-| [Dola.list](Dola.list) | Dola（豆包国际版） | 非美国 | [订阅](https://raw.githubusercontent.com/baozhididi/Loon/Rule/Dola.list) |
+| [Dola.list](Dola.list) | Dola（豆包国际版） | 🚫🇺🇸 | [订阅](https://raw.githubusercontent.com/baozhididi/Loon/Rule/Dola.list) |
 | [Grok.list](Grok.list) | Grok、Grok Bot 与 X 登录 | 自选 | [订阅](https://raw.githubusercontent.com/baozhididi/Loon/Rule/Grok.list) |
 | [WorkBuddy.list](WorkBuddy.list) | WorkBuddy 国际版 | 自选 | [订阅](https://raw.githubusercontent.com/baozhididi/Loon/Rule/WorkBuddy.list) |
 
