@@ -6,9 +6,6 @@
 
 **Loon 分流规则集**
 
-12 份独立规则 · 共 137 条 · 导入时自选策略组
-
-[![规则](https://img.shields.io/badge/%E8%A7%84%E5%88%99-12%20%E4%BB%BD-blue)](#-规则一览)
 [![客户端](https://img.shields.io/badge/%E5%AE%A2%E6%88%B7%E7%AB%AF-Loon-7C4DFF)](https://nsloon.app/)
 [![分支](https://img.shields.io/badge/%E5%88%86%E6%94%AF-Rule-green)](https://github.com/baozhididi/Loon/tree/Rule)
 
