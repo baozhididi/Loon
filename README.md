@@ -10,6 +10,8 @@
 [![客户端](https://img.shields.io/badge/%E5%AE%A2%E6%88%B7%E7%AB%AF-Loon-7C4DFF)](https://nsloon.app/)
 [![分支](https://img.shields.io/badge/%E5%88%86%E6%94%AF-Rule-green)](https://github.com/baozhididi/Loon/tree/Rule)
 
+[简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
+
 </div>
 
 ## 导入
